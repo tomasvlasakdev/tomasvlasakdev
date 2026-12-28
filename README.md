@@ -5,8 +5,6 @@ Student developer from the Czech Republic. I build full-stack web apps with Type
 <p>
   <a href="https://tomasvlasakdev.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1E6B4F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://t.me/tomasvlasakdev"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
-  <a href="mailto:vlasaktomas.cz@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.instagram.com/the_tvlasak"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-FF0069?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <!-- LinkedIn: remove the comment markers and add your profile URL.
   <a href="https://www.linkedin.com/in/YOUR_PROFILE"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   -->
